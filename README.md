@@ -104,4 +104,4 @@ Put `smart_home_energy_consumption_large.csv` in the repository folder, then run
 
 ---
 
-<p align="center"><sub>Made by <a href="https://github.com/Eclipse27">Rajat Pandey</a> · <a href="https://portfolio-xi-liart-19.vercel.app">portfolio</a></sub></p>
+<p align="center"><sub>Made by <a href="https://github.com/Eclipse27">Rajat Pandey</a> · <a href="https://rajatpandey27.vercel.app">portfolio</a></sub></p>
